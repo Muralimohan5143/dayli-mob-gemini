@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934907951292",
+    "project_id": "dayli-app",
+    "storage_bucket": "dayli-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934907951292:android:a96949c800c8eb23d4f8b9",
+        "android_client_info": {
+          "package_name": "com.example.dayli"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDERMw4dn_tvLzxeKuH-vQVoSpMsFbzp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

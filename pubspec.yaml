@@ -1,0 +1,85 @@
+name: dayli
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localization
+  easy_localization: ^3.0.5
+  intl: ^0.20.2
+
+  # UI & Utilities
+  cupertino_icons: ^1.0.8
+  intl_phone_field: ^3.2.0
+  permission_handler: ^11.1.0
+  speech_to_text: ^7.0.0
+  shared_preferences: ^2.3.3
+  flutter_tts: ^4.2.3
+  quick_actions: ^1.1.0
+
+  # Location
+  geolocator: ^12.0.0
+  geocoding:
+    ^2.1.1
+
+    # Media & Network
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  provider: ^6.1.2
+  http: ^1.6.0
+  url_launcher: ^6.3.2
+  flutter_contacts: ^1.1.9+2
+  fluttertoast:
+    ^9.0.0
+
+    # Firebase
+  firebase_core: ^4.5.0
+  firebase_messaging: ^16.1.2
+  flutter_local_notifications:
+    ^17.2.3
+
+    # 🔥 ADD THESE TWO
+  package_info_plus: ^8.0.0
+  device_info_plus: ^10.1.0
+  share_plus: ^12.0.2
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  golden_toolkit: ^0.15.0
+  mocktail: ^1.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/loginhead.png
+    - assets/images/new_logo.png
+    - assets/images/DAYLI_logo.png
+    - assets/images/DAYLI_logo_transparent.png
+    - assets/images/Dayli.new.png
+    - assets/images/Dayli.new1.png
+    - assets/images/loginhead2.png
+    - assets/images/banner_milk.png
+    - assets/images/banner_veggies.png
+    - assets/images/banner_pooja.png
+    - assets/translations/en.json
+    - assets/images/myday/
+    - assets/images/Shop.png
+    - assets/images/My_jobs.png
+    - assets/images/Services.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/Dayli.new.png"
